@@ -19,7 +19,7 @@
     "module-alias": "^2.3.5",
     "morgan": "~1.12.1",
     "multer": "2.5.0",
-    "mysql2": "^3.24.6",
+    "mysql2": "^3.26.1",
     "sequelize": "^6.37.8"
   },
   "_moduleAliases": {
